@@ -1,0 +1,53 @@
+# YouTube 自動アップロードキュー設定ファイル
+# このファイルを queue.yaml という名前でコピーして使ってください
+#
+# privacy の選択肢:
+#   private   → 非公開（自分だけ閲覧可）
+#   unlisted  → 限定公開（URLを知っている人だけ閲覧可）
+#   public    → 公開
+#
+# category_id の主な選択肢:
+#   1   → Film & Animation
+#   2   → Autos & Vehicles
+#   10  → Music
+#   15  → Pets & Animals
+#   17  → Sports
+#   20  → Gaming
+#   22  → People & Blogs（デフォルト）
+#   23  → Comedy
+#   24  → Entertainment
+#   25  → News & Politics
+#   26  → Howto & Style
+#   27  → Education
+#   28  → Science & Technology
+
+videos:
+  - title: "動画タイトル その1"
+    file: "uploads/video1.mp4"
+    description: |
+      動画の説明文をここに書きます。
+      複数行でも大丈夫です。
+    tags:
+      - vlog
+      - 日常
+    category_id: 22
+    privacy: private
+    made_for_kids: false
+
+  - title: "動画タイトル その2"
+    file: "uploads/video2.mp4"
+    description: "2本目の説明"
+    tags:
+      - tutorial
+      - how-to
+    category_id: 26
+    privacy: unlisted
+    made_for_kids: false
+
+  - title: "動画タイトル その3"
+    file: "uploads/video3.mp4"
+    description: "3本目の説明"
+    tags: []
+    category_id: 22
+    privacy: public
+    made_for_kids: false

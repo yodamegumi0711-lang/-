@@ -1,0 +1,20 @@
+# 認証情報（絶対にコミットしない）
+.env
+client_secrets.json
+token.json
+
+# アップロード済み動画ファイル
+uploads/
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 履歴（任意でコミット可）
+upload_history.json
